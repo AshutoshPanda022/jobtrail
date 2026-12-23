@@ -2,7 +2,7 @@
 
 A Kanban-style job application tracker. Add the jobs you want or have applied to, drag them between **Wishlist → Applied → Interview → Offer → Rejected**, search and filter them, and see your response rate at a glance. Everything is saved in your browser, so there is no sign-up and no server.
 
-**Live demo:** _added after the first deploy (GitHub Pages)_
+**Live demo:** https://ashutoshpanda022.github.io/jobtrail/
 
 ## Features
 
